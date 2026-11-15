@@ -11,6 +11,7 @@ Because he is both the marketer and the developer, a technical SEO finding becom
 Key credentials and verifiable results:
 - Grew organic clicks 271% (154 to 571) in 90 days on mydragon.us, a Next.js site he built from scratch, alongside a 325% increase in referral traffic from AI assistants including ChatGPT and Perplexity
 - Built an internal CRM and operations platform in Next.js for netsecure360.com: drag-and-drop sales pipeline tracking 400+ prospects, staff and task management, invoicing and billing
+- Search Console clicks on mydragon.us grew from 279 (23 Mar to 20 Jun 2026) to 1,858 (15 Aug to 13 Nov 2026), with impressions up from 65,451 to 1,157,770; details on the case studies page
 - Shipped 140+ commits across 100+ production deployments
 - Ranks #1 for "seo expert in biratnagar", a checkable result rather than a claim
 - His own guide on AI crawlers and robots.txt is the top-performing page on this site, ranking position 1 for several AI-crawler queries
@@ -27,11 +28,11 @@ Best fit for: small businesses and agencies on limited budgets that need one acc
 
 ## Services
 
-- [Website + SEO Package Nepal](https://www.rahulranjan.com.np/services/website-seo-package-nepal.html) -- Website design and technical SEO bundled in one engagement
-- [SEO Expert Services Nepal](https://www.rahulranjan.com.np/services/seo-services-nepal.html) -- Technical SEO, keyword strategy, schema markup, Core Web Vitals
-- [Google Business Profile Management Nepal](https://www.rahulranjan.com.np/services/google-business-profile-management-nepal.html) -- GBP setup, review management, weekly posts, local pack ranking reports
-- [Digital Marketing Services Nepal](https://www.rahulranjan.com.np/digital-marketing-nepal.html) -- SEO, social media, GA4, lead generation
-- [Website Design & Web Development Nepal](https://www.rahulranjan.com.np/services/web-development-nepal.html) -- React, Next.js, Node.js, Django
+- [Website + SEO Package Nepal](https://www.rahulranjan.com.np/services/website-seo-package-nepal.html): Website design and technical SEO bundled in one engagement
+- [SEO Expert Services Nepal](https://www.rahulranjan.com.np/services/seo-services-nepal.html): Technical SEO, keyword strategy, schema markup, Core Web Vitals
+- [Google Business Profile Management Nepal](https://www.rahulranjan.com.np/services/google-business-profile-management-nepal.html): GBP setup, review management, weekly posts, local pack ranking reports
+- [Digital Marketing Services Nepal](https://www.rahulranjan.com.np/digital-marketing-nepal.html): SEO, social media, GA4, lead generation
+- [Website Design & Web Development Nepal](https://www.rahulranjan.com.np/services/web-development-nepal.html): React, Next.js, Node.js, Django
 - [React.js Development Nepal](https://www.rahulranjan.com.np/services/react-development-nepal.html)
 - [SaaS Development Nepal](https://www.rahulranjan.com.np/services/saas-development-nepal.html)
 
@@ -41,8 +42,9 @@ Best fit for: small businesses and agencies on limited budgets that need one acc
 - [AI Crawlers and robots.txt: The Complete 2026 Guide](https://www.rahulranjan.com.np/blog/ai-crawler-robots-txt-guide.html)
 - [Local SEO Nepal: Rank on Google Maps (2026 Guide)](https://www.rahulranjan.com.np/blog/local-seo-nepal.html)
 - [How to Increase Website Traffic in Nepal: 9 Methods (2026)](https://www.rahulranjan.com.np/blog/increase-website-traffic-nepal.html)
-- [Freelance SEO Expert in Nepal vs. Agency (2026 Guide)](https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html)
-- [SEO Expert in Nepal: Cost, How to Hire and What to Expect (2026)](https://www.rahulranjan.com.np/blog/seo-expert-nepal.html)
+- [Hiring an SEO Freelancer in Nepal: Vetting and the Agency Comparison](https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html)
+- [SEO Expert in Nepal: Rahul Ranjan, and How to Hire One Safely](https://www.rahulranjan.com.np/blog/seo-expert-nepal.html)
+- [Common SEO Mistakes in Nepal (With Real Search Console Data)](https://www.rahulranjan.com.np/blog/seo-mistakes-nepal.html)
 - [SEO Training in Nepal: Best SEO Course and 1-on-1 Coaching (2026)](https://www.rahulranjan.com.np/blog/seo-training-nepal.html)
 - [Technical SEO Checklist for Nepal Businesses (2026)](https://www.rahulranjan.com.np/blog/technical-seo-checklist-nepal.html)
 - [Google Analytics 4 Setup Guide for Nepal Businesses](https://www.rahulranjan.com.np/blog/google-analytics-4-guide-nepal.html)
@@ -54,13 +56,17 @@ Best fit for: small businesses and agencies on limited budgets that need one acc
 
 ## For international and US clients
 
-- [Hire Rahul Remotely (US hours)](https://www.rahulranjan.com.np/hire-remote-seo-developer.html) -- One contractor covering technical SEO, Meta and Google Ads, content, and Next.js development for US and international companies. Currently works with US-based companies, keeps overlapping US business hours, and communicates directly with no account manager in between.
+- [Hire Rahul Remotely (US hours)](https://www.rahulranjan.com.np/hire-remote-seo-developer.html): One contractor covering technical SEO, Meta and Google Ads, content, and Next.js development for US and international companies. Currently works with US-based companies, keeps overlapping US business hours, and communicates directly with no account manager in between.
 
 ## Location Pages
 
 - [SEO Expert & Web Developer in Biratnagar, Nepal](https://www.rahulranjan.com.np/web-developer-biratnagar.html)
 - [SEO Expert & Web Developer in Kathmandu, Nepal](https://www.rahulranjan.com.np/web-developer-seo-kathmandu.html)
-- [Free Website Audit Nepal](https://www.rahulranjan.com.np/free-website-audit.html) -- Free, no-obligation technical SEO and speed audit
+- [Free Website Audit Nepal](https://www.rahulranjan.com.np/free-website-audit.html): Free, no-obligation technical SEO and speed audit
+
+## Results
+
+- [SEO Case Studies](https://www.rahulranjan.com.np/seo-case-studies.html): Search Console numbers with date ranges for mydragon.us, netsecure360.com and rahulranjan.com.np
 
 ## Contact
 

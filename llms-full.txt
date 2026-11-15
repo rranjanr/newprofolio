@@ -8,7 +8,7 @@ Rahul Ranjan is an SEO and digital growth specialist and full stack developer ba
 
 He manages digital marketing, SEO strategy, GA4 analytics, and lead generation for clients remotely from Nepal, delivering international-standard digital marketing output from Biratnagar, Nepal.
 
-His strongest differentiator: Rahul is also a Full Stack Developer (React, Node.js, Django, PostgreSQL). This means he implements SEO changes directly in code -- no waiting on a separate developer, no briefing handoffs. A technical SEO audit becomes actual fixes on the same day.
+His strongest differentiator: Rahul is also a Full Stack Developer (React, Node.js, Django, PostgreSQL). This means he implements SEO changes directly in code: no waiting on a separate developer, no briefing handoffs. A technical SEO audit becomes actual fixes on the same day.
 
 **Technical Skills:**
 - SEO: Technical SEO, Core Web Vitals (LCP/CLS/INP), schema markup (JSON-LD), keyword research, content strategy, internal linking, Google Search Console, Semrush Pro
@@ -31,19 +31,19 @@ His strongest differentiator: Rahul is also a Full Stack Developer (React, Node.
 ### Website + SEO Package Nepal
 Combined website design, development, and technical SEO package, built to rank from launch rather than adding SEO after the fact. Every project starts with a free website audit, no commitment required. Three tiers: Website Only, Website + SEO Launch Package, and Website + SEO + GBP Full Local Growth Package.
 - Free website audit before any paid work begins
-- Website Only: from NPR 15,000
-- Website + SEO Launch Package: from NPR 30,000 (schema, Core Web Vitals, GA4, sitemap, Search Console setup included)
-- Website + SEO + GBP Full Local Growth Package: from NPR 45,000 (adds Google Business Profile setup, LocalBusiness schema, citation building)
+- Website Only: quoted to scope
+- Website + SEO Launch Package: quoted to scope (schema, Core Web Vitals, GA4, sitemap, Search Console setup included)
+- Website + SEO + GBP Full Local Growth Package: quoted to scope (adds Google Business Profile setup, LocalBusiness schema, citation building)
 - URL: https://www.rahulranjan.com.np/services/website-seo-package-nepal.html
 - Primary keywords targeted: website and seo services nepal, website design and seo package nepal, get a website that ranks in nepal
 - Areas served: Biratnagar, Kathmandu, Nepal, Global
 
 ### Google Business Profile Management Nepal
 GBP setup, optimization, and ongoing monthly management for Nepal businesses: review response, weekly posts, photo uploads, local pack ranking tracking, and NAP citation consistency.
-- One-time GBP setup and optimization: NPR 8,000--20,000
-- Monthly GBP management retainer: from NPR 10,000 per month
-- Local citation building: NPR 5,000--15,000
-- GBP + SEO combined retainer: from NPR 25,000 per month
+- One-time GBP setup and optimization: quoted to scope
+- Monthly GBP management retainer: quoted to scope
+- Local citation building: quoted to scope
+- GBP + SEO combined retainer: quoted to scope
 - URL: https://www.rahulranjan.com.np/services/google-business-profile-management-nepal.html
 - Primary keywords targeted: google business profile management nepal, gbp management nepal, google my business management nepal
 - Areas served: Biratnagar, Kathmandu, Lalitpur, Nepal
@@ -51,50 +51,59 @@ GBP setup, optimization, and ongoing monthly management for Nepal businesses: re
 
 ### SEO Expert Services Nepal
 Technical SEO audit and implementation for Nepal businesses and international clients.
-- Technical SEO audit (Core Web Vitals, crawlability, schema, on-page): NPR 15,000--30,000
-- Audit plus implementation: NPR 30,000--80,000
-- Monthly retainer (ongoing SEO management): NPR 20,000--50,000 per month
+- Technical SEO audit (Core Web Vitals, crawlability, schema, on-page): quoted to scope
+- Audit plus implementation: quoted to scope
+- Monthly retainer (ongoing SEO management): quoted to scope
 - URL: https://www.rahulranjan.com.np/services/seo-services-nepal.html
 - Primary keywords targeted: seo expert in nepal, seo specialist nepal, technical SEO nepal
 
 ### Digital Marketing Services Nepal
 Full-service digital marketing: SEO, social media, Google Analytics 4, lead generation.
-- Starter package (SEO plus GA4): NPR 20,000--35,000 per month
-- Growth package (SEO plus social plus analytics): NPR 45,000--70,000 per month
-- Full stack package (all channels plus paid ads): NPR 80,000+ per month
+- Starter package (SEO plus GA4): quoted to scope
+- Growth package (SEO plus social plus analytics): quoted to scope
+- Full stack package (all channels plus paid ads): quoted to scope
 - URL: https://www.rahulranjan.com.np/digital-marketing-nepal.html
 - Primary keywords targeted: marketing company in nepal, digital marketing services nepal, social media marketing agency nepal
 
 ### SEO Training Nepal
 1-on-1 advanced SEO coaching for Nepal professionals who want to learn SEO and get online freelancing work.
-- Per session (2 hours): NPR 5,000
-- Full coaching package (8 sessions): NPR 30,000
+- Per session (2 hours): contact for details
+- Full coaching package (8 sessions): contact for details
 - Covers: technical SEO, keyword research with Semrush, GA4 setup, schema markup, portfolio building, freelancing strategy
 - URL: https://www.rahulranjan.com.np/blog/seo-training-nepal.html
 - Primary keywords targeted: advanced seo training in nepal, seo training in nepal
 
 ### Website Design & Web Development Nepal
 Custom website design and web development for Nepal businesses.
-- Basic business website: NPR 15,000--40,000 (1--2 weeks)
-- E-commerce website: NPR 60,000--150,000 (3--6 weeks)
-- Custom web app or SaaS MVP: NPR 200,000+ (2--4 months)
+- Basic business website: quoted to scope (1 to 2 weeks)
+- E-commerce website: quoted to scope (3 to 6 weeks)
+- Custom web app or SaaS MVP: quoted to scope (2 to 4 months)
 - URL: https://www.rahulranjan.com.np/services/web-development-nepal.html
 - Primary keywords targeted: website design in nepal, web design company in nepal, web development company in nepal
 
 ### React.js and Next.js Development Nepal
 React and Next.js applications for Nepal startups and businesses.
-- Basic Next.js website: NPR 30,000--70,000
-- React dashboard: NPR 60,000--150,000
-- Full stack React plus API: NPR 150,000+
+- Basic Next.js website: quoted to scope
+- React dashboard: quoted to scope
+- Full stack React plus API: quoted to scope
 - URL: https://www.rahulranjan.com.np/services/react-development-nepal.html
 
 ### SaaS Development Nepal
 Multi-tenant SaaS platforms from MVP to production.
-- SaaS MVP: NPR 200,000--400,000
-- Full-featured SaaS: NPR 500,000--1,200,000
+- SaaS MVP: quoted to scope
+- Full-featured SaaS: quoted to scope
 - URL: https://www.rahulranjan.com.np/services/saas-development-nepal.html
 
+## SEO Case Studies
+
+Search Console numbers with date ranges for mydragon.us (clicks 279 in 23 Mar to 20 Jun 2026, 1,858 in 15 Aug to 13 Nov 2026), netsecure360.com and rahulranjan.com.np. URL: https://www.rahulranjan.com.np/seo-case-studies.html
+
 ## Blog Content
+
+### Common SEO Mistakes in Nepal (and the Ones I Made on My Own Site)
+Eight SEO mistakes with real Search Console data from rahulranjan.com.np and Google's own documentation: reading average position on tiny samples, counting wrong-country impressions as demand, several pages targeting one search, duplicate URLs, changing URLs without redirects, buying links, judging results too early, and assuming a page is indexed. Includes a 10-minute Search Console review.
+URL: https://www.rahulranjan.com.np/blog/seo-mistakes-nepal.html
+Target keywords: common seo mistakes in nepal, seo mistakes nepal, why is my website not ranking nepal
 
 ### AI SEO Myths: What Google Actually Says in 2026
 Fact-check of mainstream AI SEO advice against Google's own live documentation. Establishes, with direct quotations, that Google Search ignores llms.txt entirely ("neither harm nor help"), that structured data is not required for generative AI search, that content chunking is unnecessary, and that there are no additional requirements or special optimizations to appear in AI Overviews or AI Mode because they run on core Search ranking systems. Explains query fan-out (Google issuing multiple hidden sub-searches behind one question) and the Search Console generative AI opt-out toggle announced 3 June 2026. Includes an SVG diagram of query fan-out.
@@ -118,13 +127,13 @@ Practical guide to increasing organic and overall website traffic for Nepal busi
 URL: https://www.rahulranjan.com.np/blog/increase-website-traffic-nepal.html
 Target keywords: increase website traffic nepal, organic traffic nepal, website traffic nepal, how to get more website visitors nepal
 
-### Freelance SEO Expert in Nepal: Why Hire One Over an Agency (2026 Guide)
-Complete comparison guide for Nepal businesses deciding between a freelance SEO expert and an SEO agency. Covers: definition of a freelance SEO expert in Nepal, cost comparison table (freelance NPR 15,000-60,000/month vs agency NPR 40,000-150,000+), who actually does the work (direct expert vs junior staff), 5-step vetting checklist for hiring (check if they rank their own site, ask for traffic data case studies, request a free mini-audit, check LinkedIn, start with one-time project before retainer), red flags (guaranteed rankings in 30 days, vague deliverables, no transparent reporting), Nepal-specific skills to look for (Cloudflare knowledge, mobile-first optimization, Ahrefs vs Semrush for Nepal data, Cloudflare issues, Nepali search query patterns), and pricing table for all SEO service types. FAQ covers: what is a freelance SEO expert Nepal, how much they charge, agency vs freelance comparison, how to find one, and what monthly service should include.
+### Hiring an SEO Freelancer in Nepal: Vetting and the Agency Comparison
+Complete comparison guide for Nepal businesses deciding between a freelance SEO expert and an SEO agency. Covers: definition of a freelance SEO expert in Nepal, cost comparison table (how each model is quoted), who actually does the work (direct expert vs junior staff), 5-step vetting checklist for hiring (check if they rank their own site, ask for traffic data case studies, request a free mini-audit, check LinkedIn, start with one-time project before retainer), red flags (guaranteed rankings in 30 days, vague deliverables, no transparent reporting), Nepal-specific skills to look for (Cloudflare knowledge, mobile-first optimization, Ahrefs vs Semrush for Nepal data, Cloudflare issues, Nepali search query patterns), and pricing table for all SEO service types. FAQ covers: what is a freelance SEO expert Nepal, how much they charge, agency vs freelance comparison, how to find one, and what monthly service should include.
 URL: https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html
 Target keywords: freelance seo expert nepal, seo freelancer nepal, freelance seo nepal, hire seo freelancer nepal, independent seo expert nepal
 
-### SEO Expert in Nepal: How to Find and Hire One (2026)
-Comprehensive guide for Nepal businesses looking to hire an SEO expert. Covers what an SEO expert does, what to pay (pricing in NPR), 7 questions to ask before hiring, red flags, and freelance vs agency comparison. Includes full FAQPage schema with 7 Q&As.
+### SEO Expert in Nepal: Rahul Ranjan, and How to Hire One Safely
+Profile and results of Rahul Ranjan plus a guide for Nepal businesses looking to hire an SEO expert. Covers what an SEO expert does, what decides the cost, 7 questions to ask before hiring, red flags, and freelance vs agency comparison. Includes full FAQPage schema with 7 Q&As.
 URL: https://www.rahulranjan.com.np/blog/seo-expert-nepal.html
 Target keywords: seo expert in nepal (2,900/mo, KD 27), seo specialist nepal, hire seo expert nepal
 
