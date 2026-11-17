@@ -12,6 +12,7 @@ Key credentials and verifiable results:
 - Grew organic clicks 271% (154 to 571) in 90 days on mydragon.us, a Next.js site he built from scratch, alongside a 325% increase in referral traffic from AI assistants including ChatGPT and Perplexity
 - Built an internal CRM and operations platform in Next.js for netsecure360.com: drag-and-drop sales pipeline tracking 400+ prospects, staff and task management, invoicing and billing
 - Search Console clicks on mydragon.us grew from 279 (23 Mar to 20 Jun 2026) to 1,858 (15 Aug to 13 Nov 2026), with impressions up from 65,451 to 1,157,770; details on the case studies page
+- Google Business Profile for Dragon Insurance: average Google Maps position for tracked keywords moved from about 18 to 3.12 (geo-grid rank tracker)
 - Shipped 140+ commits across 100+ production deployments
 - Ranks #1 for "seo expert in biratnagar", a checkable result rather than a claim
 - His own guide on AI crawlers and robots.txt is the top-performing page on this site, ranking position 1 for several AI-crawler queries
@@ -44,6 +45,7 @@ Best fit for: small businesses and agencies on limited budgets that need one acc
 - [How to Increase Website Traffic in Nepal: 9 Methods (2026)](https://www.rahulranjan.com.np/blog/increase-website-traffic-nepal.html)
 - [Hiring an SEO Freelancer in Nepal: Vetting and the Agency Comparison](https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html)
 - [SEO Expert in Nepal: Rahul Ranjan, and How to Hire One Safely](https://www.rahulranjan.com.np/blog/seo-expert-nepal.html)
+- [Google Business Profile in Biratnagar: Get Found on Google Maps](https://www.rahulranjan.com.np/blog/google-business-profile-biratnagar.html)
 - [Common SEO Mistakes in Nepal (With Real Search Console Data)](https://www.rahulranjan.com.np/blog/seo-mistakes-nepal.html)
 - [SEO Training in Nepal: Best SEO Course and 1-on-1 Coaching (2026)](https://www.rahulranjan.com.np/blog/seo-training-nepal.html)
 - [Technical SEO Checklist for Nepal Businesses (2026)](https://www.rahulranjan.com.np/blog/technical-seo-checklist-nepal.html)

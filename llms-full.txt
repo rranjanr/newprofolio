@@ -47,7 +47,7 @@ GBP setup, optimization, and ongoing monthly management for Nepal businesses: re
 - URL: https://www.rahulranjan.com.np/services/google-business-profile-management-nepal.html
 - Primary keywords targeted: google business profile management nepal, gbp management nepal, google my business management nepal
 - Areas served: Biratnagar, Kathmandu, Lalitpur, Nepal
-- Credential: 1 year of hands-on Google Business Profile management and optimization experience
+- Credential: 1 year of hands-on Google Business Profile management and optimization experience. Result: Dragon Insurance (US insurance agency) average Google Maps position for tracked keywords moved from about 18 to 3.12, measured with a geo-grid rank tracker
 
 ### SEO Expert Services Nepal
 Technical SEO audit and implementation for Nepal businesses and international clients.
@@ -99,6 +99,11 @@ Multi-tenant SaaS platforms from MVP to production.
 Search Console numbers with date ranges for mydragon.us (clicks 279 in 23 Mar to 20 Jun 2026, 1,858 in 15 Aug to 13 Nov 2026), netsecure360.com and rahulranjan.com.np. URL: https://www.rahulranjan.com.np/seo-case-studies.html
 
 ## Blog Content
+
+### Google Business Profile in Biratnagar: Get Found on Google Maps
+Short guide for Biratnagar restaurants, hospitals, clinics and new businesses on getting into the top three Google Maps results. Covers Google's three local ranking factors, what GBP management includes (verification help, categories, photo structure, reviews, posts, customer journey tracking), common mistakes against Google's guidelines, and a free profile audit via WhatsApp. Proof: Dragon Insurance moved from about position 18 to 3.12.
+URL: https://www.rahulranjan.com.np/blog/google-business-profile-biratnagar.html
+Target keywords: google business profile biratnagar, google maps listing biratnagar, gbp optimization biratnagar
 
 ### Common SEO Mistakes in Nepal (and the Ones I Made on My Own Site)
 Eight SEO mistakes with real Search Console data from rahulranjan.com.np and Google's own documentation: reading average position on tiny samples, counting wrong-country impressions as demand, several pages targeting one search, duplicate URLs, changing URLs without redirects, buying links, judging results too early, and assuming a page is indexed. Includes a 10-minute Search Console review.
