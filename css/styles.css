@@ -2265,3 +2265,13 @@ section#contact {
     #home .hero-name { background-position: 50% 0; }
     #hero-spotlight { display: none; }
 }
+
+/* ─── LCP: the hero headline and tagline must paint immediately ───
+   They are the Largest Contentful Paint candidates on mobile. Fading them in from opacity 0
+   delayed LCP by about 1.9s on a throttled phone, so they keep the slide but skip the fade. */
+@keyframes heroRiseNoFade {
+    from { transform: translateY(26px); }
+    to   { transform: translateY(0); }
+}
+#home h1.hv,
+#home p.hv { animation-name: heroRiseNoFade; }

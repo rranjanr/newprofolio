@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="preload" href="/css/tw-9f522c.css" as="style">
     <title>Rahul Ranjan | SEO Expert &amp; Digital Growth Specialist, Nepal</title>
     <link rel="shortcut icon" href="/images/profile_image.png" type="image/x-icon">
     <meta name="description"
@@ -160,9 +162,7 @@
       "name": "Rahul Ranjan - Portfolio",
       "url": "https://www.rahulranjan.com.np",
       "description": "Portfolio of Rahul Ranjan, SEO and digital growth specialist and full stack developer from Biratnagar, Nepal",
-      "author": {
-        "@id": "https://www.rahulranjan.com.np/#rahul-ranjan"
-      }
+      "author": {"@type": "Person", "@id": "https://www.rahulranjan.com.np/#rahul-ranjan", "name": "Rahul Ranjan", "url": "https://www.rahulranjan.com.np/", "jobTitle": "SEO Expert and Digital Marketing Consultant", "sameAs": ["https://www.linkedin.com/in/rahul-ranjan-dev/", "https://github.com/rranjanr"]}
     }
     </script>
 
@@ -274,34 +274,7 @@
     </script>
 
     <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Custom Tailwind Configuration -->
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#2563EB',
-                        secondary: '#059669',
-                        accent: '#8B5CF6',
-                        dark: '#070C18',
-                        light: '#F8FAFC',
-                        gray: {
-                            700: '#1B2740',
-                            800: '#111A2E',
-                            900: '#0B1322',
-                        },
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            },
-            plugins: [],
-        }
-    </script>
+<!-- Custom Tailwind Configuration -->
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XHSBCEGMD4"></script>
@@ -315,11 +288,11 @@
 
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
-        (function(c,l,a,r,i,t,y){
+        window.addEventListener("load", function () { (function(c,l,a,r,i,t,y){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window, document, "clarity", "script", "xixyxw6am4");
+        })(window, document, "clarity", "script", "xixyxw6am4"); });
     </script>
 
     <!-- Font Awesome for icons -->
@@ -336,6 +309,7 @@
 
     <!-- Ahrefs Analytics -->
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="A3fUj9Ix+DWtRvNRZZbfZA" async></script>
+  <link rel="stylesheet" href="/css/tw-9f522c.css">
 </head>
 
 <body class="text-dark dark:text-light min-h-screen flex flex-col cursor-hidden">
@@ -486,7 +460,7 @@
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                     <div class="space-y-6" data-aos="fade-right">
-                        <p class="text-lg">I'm Rahul Ranjan, an SEO and digital growth specialist from Biratnagar, Nepal, who also ships the code. I run SEO, Meta and Google Ads, Google Business Profile, analytics and content for client accounts, and I build the sites and internal tools those campaigns run on.</p>
+                        <p class="text-lg">I'm Rahul Ranjan, an SEO and digital growth specialist from Biratnagar, Nepal, who also ships the code. I run SEO, Meta and Google Ads, <a href="/blog/google-business-profile-biratnagar.html" class="text-blue-400 underline">Google Business Profile</a>, analytics and content for client accounts, and I build the sites and internal tools those campaigns run on.</p>
                         <p class="text-lg">What that looks like in practice: I built <strong>mydragon.us</strong> from scratch in Next.js and Node.js, then ran a 90-day technical SEO campaign that grew organic clicks <strong>271%</strong>, from 154 to 571, and traffic from AI assistants like ChatGPT and Perplexity by <strong>325%</strong>. I also took its Google Business Profile from about position 18 to an average of <strong>3.12</strong> on Google Maps. For <strong>netsecure360.com</strong> I run the website, SEO, Meta ads and social media while maintaining an internal CRM I built in Next.js, with a drag-and-drop pipeline tracking 400+ prospects, task management and invoicing. The Search Console numbers, with date ranges, are on the <a href="/seo-case-studies.html" class="text-primary underline">SEO case studies</a> page.</p>
                         <p class="text-lg">Because I am both the marketer and the developer, a technical SEO audit becomes a shipped fix the same day. There is no dev queue and no briefing handoff. I'm a BCA graduate and available for SEO, digital marketing and development work, including white-label and overflow work for agencies.</p>
                         <div class="flex space-x-6 mt-8">
@@ -1410,10 +1384,10 @@
     </footer>
 
     <!-- AOS Animation Library -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <!-- Custom Scripts -->
-    <script src="js/main.js"></script>
+    <script defer src="js/main.js"></script>
 
     <!-- Google Analytics Event Tracking -->
     <script>
@@ -1467,7 +1441,7 @@
 
             window.addEventListener('scroll', checkSectionVisibility);
             window.addEventListener('resize', checkSectionVisibility);
-            checkSectionVisibility(); // run once on load
+            window.addEventListener("load", function () { requestAnimationFrame(checkSectionVisibility); }); // first check after load, so it never forces an early layout
 
         });
     </script>

@@ -13,3 +13,7 @@ Thumbs.db
 # would be publicly downloadable from the live domain. Keep them out of the repo.
 *.xlsx
 *.csv
+
+# CSS build tooling dependencies
+_build/node_modules/
+_build/.tmp-*

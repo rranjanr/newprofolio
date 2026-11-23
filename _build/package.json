@@ -1,0 +1,11 @@
+{
+  "name": "rahulranjan-css-build",
+  "private": true,
+  "description": "Builds the purged Tailwind CSS bundles in /css from the HTML pages. Not deployed: Jekyll skips _build/.",
+  "scripts": {
+    "build": "node rebuild.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
