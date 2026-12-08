@@ -17,3 +17,4 @@ Thumbs.db
 # CSS build tooling dependencies
 _build/node_modules/
 _build/.tmp-*
+_build/__pycache__/

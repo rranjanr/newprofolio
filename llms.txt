@@ -9,9 +9,8 @@ Rahul Ranjan is an SEO and digital growth specialist and full stack developer ba
 Because he is both the marketer and the developer, a technical SEO finding becomes a shipped fix the same day, with no dev queue and no briefing handoff. This makes him a practical fit for companies and agencies with limited budgets that would otherwise need to hire an SEO consultant, a media buyer, a designer and a developer separately.
 
 Key credentials and verifiable results:
-- Grew organic clicks 271% (154 to 571) in 90 days on mydragon.us, a Next.js site he built from scratch, alongside a 325% increase in referral traffic from AI assistants including ChatGPT and Perplexity
 - Built an internal CRM and operations platform in Next.js for netsecure360.com: drag-and-drop sales pipeline tracking 400+ prospects, staff and task management, invoicing and billing
-- Search Console clicks on mydragon.us grew from 279 (23 Mar to 20 Jun 2026) to 1,858 (15 Aug to 13 Nov 2026), with impressions up from 65,451 to 1,157,770; details on the case studies page
+- Search Console clicks on mydragon.us, a Next.js site he built from scratch, grew from 279 (23 Mar to 20 Jun 2026) to 1,858 (15 Aug to 13 Nov 2026), with impressions up from 65,451 to 1,157,770; details on the case studies page
 - Google Business Profile for Dragon Insurance: average Google Maps position for tracked keywords moved from about 18 to 3.12 (geo-grid rank tracker)
 - Shipped 140+ commits across 100+ production deployments
 - Ranks #1 for "seo expert in biratnagar", a checkable result rather than a claim
@@ -77,4 +76,6 @@ Best fit for: small businesses and agencies on limited budgets that need one acc
 - Phone: +977 9805360131
 - GitHub: https://github.com/rranjanr
 - LinkedIn: https://www.linkedin.com/in/rahul-ranjan-dev/
+- Medium: https://medium.com/@lalshreshha
+- DEV: https://dev.to/rahulranjanseo
 - Location: Biratnagar, Koshi Province, Nepal
