@@ -56,16 +56,8 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Should I use Next.js or React for my Nepal startup?",
-        "acceptedAnswer": {"@type": "Answer", "text": "For most Nepal startups that need SEO and a public-facing website, Next.js is the better choice because it handles server-side rendering automatically. Use plain React when you're building an internal tool, admin dashboard, or SaaS product where SEO doesn't matter."}
-      },
-      {
-        "@type": "Question",
-        "name": "Is Next.js more expensive to develop than React?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Not significantly. Next.js is built on top of React, so any React developer can learn it quickly. The hosting cost is slightly higher (Vercel vs a static host) but for most Nepal startups the difference is under NPR 5,000/month."}
-      }
+      {"@type": "Question", "name": "Should I use Next.js or React for my Nepal startup?", "acceptedAnswer": {"@type": "Answer", "text": "For public-facing websites and anything that needs SEO, use Next.js. For internal tools or auth-gated SaaS dashboards where SEO doesn't matter, plain React is fine and simpler to deploy."}},
+      {"@type": "Question", "name": "Is Next.js more expensive to develop than React?", "acceptedAnswer": {"@type": "Answer", "text": "Not significantly. Development cost is similar. Hosting may be slightly higher if you use SSR, but Next.js static exports are free on platforms like Vercel or Netlify."}}
     ]
   }
   </script>
@@ -304,6 +296,9 @@
         <ul class="space-y-2 text-gray-400">
           <li><a href="/" class="hover:text-primary transition-colors">Home</a></li>
           <li><a href="/services/" class="hover:text-primary transition-colors">Services</a></li>
+          <li><a href="/services/saas-development-nepal.html" class="hover:text-primary transition-colors">SaaS Development Nepal</a></li>
+          <li><a href="/digital-marketing-nepal.html" class="hover:text-primary transition-colors">Digital Marketing Expert Nepal</a></li>
+          <li><a href="/services/meta-ads-expert-nepal.html" class="hover:text-primary transition-colors">Meta Ads Expert Nepal</a></li>
           <li><a href="/blog/" class="hover:text-primary transition-colors">Blog</a></li>
           <li><a href="/web-developer-biratnagar.html" class="hover:text-primary transition-colors">Web Developer Biratnagar</a></li>
         

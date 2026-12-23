@@ -66,31 +66,11 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What is the difference between GPTBot and OAI-SearchBot?",
-        "acceptedAnswer": {"@type": "Answer", "text": "GPTBot collects content that may be used for training OpenAI models. OAI-SearchBot is the crawler that makes a site eligible to be surfaced and cited inside ChatGPT search results. They are separate user-agents and separate decisions. Blocking GPTBot opts you out of training while keeping ChatGPT search visibility. Blocking OAI-SearchBot removes your site from ChatGPT search results entirely, which is the mistake most sites make when they try to block AI."}
-      },
-      {
-        "@type": "Question",
-        "name": "Does blocking Google-Extended remove me from AI Overviews?",
-        "acceptedAnswer": {"@type": "Answer", "text": "No. Google-Extended controls Gemini app grounding and model training. It does not control AI Overviews or AI Mode. Google states that AI is built into Search and that robots.txt directives for Googlebot are the control for site owners. To manage AI Overviews specifically, use the Search Console generative AI toggle announced in June 2026, or page-level nosnippet, data-nosnippet and max-snippet tags."}
-      },
-      {
-        "@type": "Question",
-        "name": "What are Anthropic's three crawlers?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Anthropic operates three distinct crawlers, all of which respect robots.txt. ClaudeBot collects web content that may contribute to model training. Claude-SearchBot navigates the web to improve search result quality, so it is the one that matters for being cited in Claude's answers. Claude-User fetches a page when an individual Claude user asks a question that requires accessing that site. Each is controlled by its own user-agent block in robots.txt."}
-      },
-      {
-        "@type": "Question",
-        "name": "How do I track traffic from ChatGPT in Google Analytics?",
-        "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT automatically appends utm_source=chatgpt.com to referral URLs, so visits appear in Google Analytics 4 without any setup on your side. In GA4 open Reports, then Acquisition, then Traffic acquisition, and add Session source / medium as the dimension to find chatgpt.com. Perplexity and other assistants typically arrive as ordinary referrals from their own domains."}
-      },
-      {
-        "@type": "Question",
-        "name": "Should a small business block AI crawlers?",
-        "acceptedAnswer": {"@type": "Answer", "text": "For most service businesses, no. Being cited in an AI answer is free distribution to someone actively researching your service. Blocking makes sense mainly for publishers whose revenue depends on the pageview itself, or for sites with proprietary content they do not want in training data. A reasonable middle position is to allow the search crawlers such as OAI-SearchBot and Claude-SearchBot while blocking the training crawlers such as GPTBot and ClaudeBot."}
-      }
+      {"@type": "Question", "name": "What is the difference between GPTBot and OAI-SearchBot?", "acceptedAnswer": {"@type": "Answer", "text": "GPTBot collects content that may train OpenAI models. OAI-SearchBot makes your site eligible to appear and be cited in ChatGPT search. Blocking GPTBot opts you out of training while keeping search visibility. Blocking OAI-SearchBot removes you from ChatGPT search results."}},
+      {"@type": "Question", "name": "Does blocking Google-Extended remove me from AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google-Extended controls Gemini grounding and training, not AI Overviews or AI Mode. Those run on Googlebot because AI is built into Search. Use the Search Console generative AI toggle, or nosnippet and max-snippet at page level."}},
+      {"@type": "Question", "name": "What are Anthropic's three crawlers?", "acceptedAnswer": {"@type": "Answer", "text": "ClaudeBot collects content that may contribute to training. Claude-SearchBot improves search result quality and is the one that matters for citation. Claude-User fetches a page when a user asks about it. All three respect robots.txt and each has its own user-agent block."}},
+      {"@type": "Question", "name": "How do I track ChatGPT traffic in Google Analytics?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT automatically appends utm_source=chatgpt.com to referral URLs, so it appears in GA4 with no setup. Open Reports, then Acquisition, then Traffic acquisition, and switch the dimension to Session source / medium to find chatgpt.com."}},
+      {"@type": "Question", "name": "Should a small business block AI crawlers?", "acceptedAnswer": {"@type": "Answer", "text": "Usually no. Being cited is free distribution to someone actively researching your service. Blocking mainly suits publishers who monetise the pageview itself. A middle path is allowing the search crawlers while blocking the training crawlers."}}
     ]
   }
   </script>
@@ -347,7 +327,7 @@
           </div>
         </div>
 
-        <p class="text-gray-700 mb-6 leading-relaxed">Crawler access is only the first step. For what to do once AI search engines can read your pages, see the <a href="/blog/seo-geo-aeo-ai-search-2026.html" class="text-primary font-semibold hover:underline">SEO, GEO and AEO guide for 2026</a>.</p>
+        <p class="text-gray-700 mb-6 leading-relaxed">Crawler access is only the first step. For what to do once AI search engines can read your pages, see the <a href="/blog/seo-geo-aeo-ai-search-2026.html" class="text-primary font-semibold hover:underline">AI SEO guide for Nepal, with real data</a>.</p>
 
         <h2 class="text-2xl font-bold mt-12 mb-6" style="color:var(--text-1)">Frequently Asked Questions</h2>
         <div class="space-y-4 mb-8">
@@ -436,8 +416,10 @@
       <div>
         <h4 class="font-semibold mb-3">SEO Resources</h4>
         <ul class="space-y-2 text-sm text-gray-400">
-          <li><a href="/services/seo-services-nepal.html" class="hover:text-white transition-colors">SEO Price in Nepal</a></li>
+          <li><a href="/services/seo-services-nepal.html" class="hover:text-white transition-colors">SEO Services Nepal</a></li>
           <li><a href="/blog/seo-expert-nepal.html" class="hover:text-white transition-colors">SEO Expert in Nepal</a></li>
+          <li><a href="/digital-marketing-nepal.html" class="hover:text-white transition-colors">Digital Marketing Expert Nepal</a></li>
+          <li><a href="/services/meta-ads-expert-nepal.html" class="hover:text-white transition-colors">Meta Ads Expert Nepal</a></li>
           <li><a href="/blog/what-google-says-ai-seo-2026.html" class="hover:text-white transition-colors">AI SEO Myths</a></li>
           <li><a href="/free-website-audit.html" class="hover:text-white transition-colors">Free Website Audit</a></li>
         </ul>

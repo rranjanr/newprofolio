@@ -6,8 +6,8 @@
   <link rel="preload" href="../css/styles.css" as="style">
   <link rel="preload" href="/css/tw-63a983.css" as="style">
   <meta name="theme-color" content="#2563EB">
-  <title>SaaS Development in Nepal: Build Your SaaS Product</title>
-  <meta name="description" content="SaaS development services from a Nepal-based Developer who built a production multi-tenant SMS SaaS. React, Node.js, PostgreSQL, Redis. Transparent pricing.">
+  <title>SaaS Development in Nepal: Multi-Tenant, eSewa Ready</title>
+  <meta name="description" content="SaaS development in Nepal by the lead developer of Foxnett Bulk SMS: tenant isolation, eSewa verification, KYC, job queues and a documented API.">
   <link rel="canonical" href="https://www.rahulranjan.com.np/services/saas-development-nepal.html">
     <meta name="geo.region" content="NP-P1">
     <meta name="geo.placename" content="Biratnagar, Koshi Province, Nepal">
@@ -15,15 +15,15 @@
     <meta name="ICBM" content="26.4525, 87.2718">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Rahul Ranjan">
-  <meta property="og:title" content="SaaS Development in Nepal: Build Your SaaS Product">
-  <meta property="og:description" content="SaaS development services from a Nepal-based Developer who built a production multi-tenant SMS SaaS. React, Node.js, PostgreSQL, Redis. Transparent pricing.">
+  <meta property="og:title" content="SaaS Development in Nepal: Multi-Tenant, eSewa Ready">
+  <meta property="og:description" content="SaaS development in Nepal by the lead developer of Foxnett Bulk SMS: tenant isolation, eSewa verification, KYC, job queues and a documented API.">
   <meta property="og:url" content="https://www.rahulranjan.com.np/services/saas-development-nepal.html">
   <meta property="og:image" content="https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal-og.jpg">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_NP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SaaS Development in Nepal: Build Your SaaS Product">
-  <meta name="twitter:description" content="SaaS development services from a Nepal-based Developer who built a production multi-tenant SMS SaaS. React, Node.js, PostgreSQL, Redis. Transparent pricing.">
+  <meta name="twitter:title" content="SaaS Development in Nepal: Multi-Tenant, eSewa Ready">
+  <meta name="twitter:description" content="SaaS development in Nepal by the lead developer of Foxnett Bulk SMS: tenant isolation, eSewa verification, KYC, job queues and a documented API.">
   <meta name="twitter:image" content="https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal-og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "SaaS Development Services Nepal",
-    "description": "SaaS development services in Nepal. Multi-tenant platforms, payment integration (eSewa, Khalti), REST API, Redis queues. Production-grade from MVP to scale.",
+    "description": "SaaS development in Nepal: multi-tenant platforms, eSewa and Khalti payment verification, KYC onboarding, REST APIs and Redis job queues.",
     "provider": {"@type": "Person", "@id": "https://www.rahulranjan.com.np/#rahul-ranjan", "name": "Rahul Ranjan", "url": "https://www.rahulranjan.com.np/", "jobTitle": "SEO Expert and Digital Marketing Consultant", "sameAs": ["https://www.linkedin.com/in/rahul-ranjan-dev/", "https://github.com/rranjanr"]},
     "areaServed": [{"@type": "Country", "name": "Nepal"}, "Global"],
     "serviceType": "SaaS Development",
@@ -54,8 +54,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type": "Question", "name": "How much does SaaS development cost in Nepal?", "acceptedAnswer": {"@type": "Answer", "text": "SaaS development cost depends on feature scope, integrations, multi-tenancy requirements, and timeline. Contact with your specific requirements for a detailed estimate."}},
-      {"@type": "Question", "name": "Can you integrate eSewa or Khalti for a SaaS product in Nepal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I've implemented eSewa payment integration for a production SaaS (Foxnett), including the mandatory server-to-server verification step that many Nepal developers skip. I can integrate eSewa, Khalti, and bank payment gateways."}}
+      {"@type": "Question", "name": "How much does SaaS development cost in Nepal?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the number of user roles, payment methods, outside integrations and whether each customer needs separate data. I quote after reading your scope, so please send the problem you are solving and the one thing the first version must do."}},
+      {"@type": "Question", "name": "How long does it take to build a SaaS MVP?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three months is typical for an MVP with login, billing and one workflow. A clickable prototype takes two to four weeks. A production system with tenant isolation, KYC and a public API is closer to four to eight months."}},
+      {"@type": "Question", "name": "Can you integrate eSewa or Khalti for a SaaS in Nepal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I built the eSewa integration for Foxnett Bulk SMS in production, including the server-to-server check that confirms the money arrived before credits are added. Khalti follows the same pattern: your server looks the payment up before it unlocks anything."}},
+      {"@type": "Question", "name": "Can a Nepali SaaS charge customers automatically every month?", "acceptedAnswer": {"@type": "Answer", "text": "Not in the way card subscriptions work abroad. In the standard eSewa and Khalti checkout the customer approves each payment, so most local products use prepaid credits or a renewal reminder with a payment link. I plan the billing around that from the start."}},
+      {"@type": "Question", "name": "What does multi-tenant mean, and do I need it?", "acceptedAnswer": {"@type": "Answer", "text": "Multi-tenant means many customers share one system while each sees only their own data. You need it if you are selling the same product to several companies. If you are building an internal tool for one company, you do not, and leaving it out makes the project smaller."}},
+      {"@type": "Question", "name": "Who owns the code and the accounts?", "acceptedAnswer": {"@type": "Answer", "text": "You do. The code repository, the hosting account, the domain and the payment merchant account should all be in your company's name from the first week, with access given to me."}}
     ]
   }
   </script>
@@ -176,17 +180,30 @@
         </div>
       </div>
 
-      <h2 class="text-3xl font-bold mb-8 text-center">Typical Timelines</h2>
-      <div class="overflow-x-auto mb-16">
-        <table class="w-full text-sm border-collapse">
-          <thead><tr class="bg-orange-500 text-white"><th class="p-4 text-left rounded-tl-xl">Scope</th><th class="p-4 text-left rounded-tr-xl">Timeline</th></tr></thead>
-          <tbody class="divide-y divide-gray-200">
-            <tr class="bg-white"><td class="p-4 font-medium">SaaS MVP (3–5 core features)</td><td class="p-4">2–3 months</td></tr>
-            <tr class="bg-gray-50"><td class="p-4 font-medium">Full-Featured SaaS + Admin</td><td class="p-4">4–6 months</td></tr>
-            <tr class="bg-white"><td class="p-4 font-medium">Ongoing feature development</td><td class="p-4">Monthly retainer</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <h2 class="text-3xl font-bold mb-4">How a Safe eSewa or Khalti Payment Works in a SaaS</h2>
+      <p class="text-gray-600 mb-6">This is the part I check first when I am asked to look at someone else's SaaS. The customer's browser coming back to a "success" page proves nothing, because anybody can type that address. Your server has to ask the wallet's server whether the money arrived, and only then add the credits.</p>
+      <figure class="mb-4 bg-white border border-gray-200 rounded-2xl p-4 overflow-x-auto">
+        <svg viewBox="0 0 760 250" role="img" aria-labelledby="payT payD" style="width:100%;min-width:620px;height:auto;font-family:Inter,Arial,sans-serif">
+          <title id="payT">Payment verification flow for a SaaS in Nepal</title>
+          <desc id="payD">Five steps: the app creates a pending order, the customer pays in eSewa or Khalti, the browser returns, the server asks the wallet for the payment status, and credits are added only if the status and the amount match.</desc>
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+          <g fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"><rect x="8" y="30" width="126" height="84" rx="10"/><rect x="160" y="30" width="126" height="84" rx="10"/><rect x="312" y="30" width="126" height="84" rx="10"/></g>
+          <g fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"><rect x="464" y="30" width="126" height="84" rx="10"/></g>
+          <g fill="#ecfdf5" stroke="#059669" stroke-width="1.5"><rect x="616" y="30" width="136" height="84" rx="10"/></g>
+          <g stroke="#64748b" stroke-width="1.6" marker-end="url(#ar)"><path d="M134 72H158"/><path d="M286 72H310"/><path d="M438 72H462"/><path d="M590 72H614"/></g>
+          <g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="71" y="58">1. Create order</text><text x="223" y="58">2. Customer pays</text><text x="375" y="58">3. Browser returns</text><text x="527" y="58">4. Server checks</text><text x="684" y="58">5. Add credits</text></g>
+          <g font-size="11.5" fill="#475569" text-anchor="middle"><text x="71" y="80">saved as pending,</text><text x="71" y="96">own reference ID</text><text x="223" y="80">inside eSewa</text><text x="223" y="96">or Khalti</text><text x="375" y="80">not proof that</text><text x="375" y="96">money moved</text><text x="527" y="80">status and amount,</text><text x="527" y="96">server to server</text><text x="684" y="80">once only, in one</text><text x="684" y="96">database step</text></g>
+          <path d="M375 114V170H684V118" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+          <text x="530" y="192" font-size="12.5" font-weight="700" fill="#b91c1c" text-anchor="middle">The shortcut that loses money: credits added on the return page</text>
+          <text x="530" y="212" font-size="11.5" fill="#475569" text-anchor="middle">Step 4 skipped, so a copied success link can buy free usage</text>
+        </svg>
+        <figcaption class="text-xs text-gray-500 mt-2">The order I build it in. Step 4 is the server-to-server check I shipped for eSewa on Foxnett Bulk SMS.</figcaption>
+      </figure>
+      <ul class="text-gray-600 space-y-2 mb-16 list-disc pl-6">
+        <li><strong class="text-dark">Compare the amount, not just the status.</strong> A payment can be complete and still be for less than the plan costs.</li>
+        <li><strong class="text-dark">Make step 5 safe to repeat.</strong> People refresh pages and callbacks can arrive twice. One order may only ever add credits once.</li>
+        <li><strong class="text-dark">Re-check pending orders on a schedule.</strong> If the customer pays and then loses signal, a background job asks the wallet again and finishes the order.</li>
+      </ul>
 
       <h2 class="text-3xl font-bold mb-4">What Building SaaS in Nepal Actually Involves</h2>
       <p class="text-gray-600 mb-6">Most SaaS projects in Nepal do not fail on the frontend. They fail on the parts customers never see: billing that cannot handle a failed eSewa callback, no tenant isolation so one customer can read another's data, or a job queue that silently drops messages under load. These are the pieces I build first.</p>
@@ -209,25 +226,33 @@
         </div>
       </div>
 
-      <h2 class="text-3xl font-bold mb-4">Realistic SaaS Budgets and Timelines</h2>
-      <div class="overflow-x-auto mb-10">
+      <h2 class="text-3xl font-bold mb-4">SaaS Stages, Timelines and What Decides the Quote</h2>
+      <div class="overflow-x-auto mb-4">
         <table class="w-full text-sm border-collapse">
           <thead><tr class="bg-primary text-white">
-            <th class="p-4 text-left rounded-tl-xl">Stage</th><th class="p-4 text-left">Price (NPR)</th><th class="p-4 text-left rounded-tr-xl">Timeline</th>
+            <th class="p-4 text-left rounded-tl-xl">Stage</th><th class="p-4 text-left">What moves the quote</th><th class="p-4 text-left rounded-tr-xl">Timeline</th>
           </tr></thead>
           <tbody class="divide-y divide-gray-200">
-            <tr class="bg-white"><td class="p-4 font-medium">Clickable prototype, one core flow</td><td class="p-4">60,000 - 120,000</td><td class="p-4 text-gray-500">2 - 4 weeks</td></tr>
-            <tr class="bg-gray-50"><td class="p-4 font-medium">MVP with auth, billing and one workflow</td><td class="p-4">200,000 - 400,000</td><td class="p-4 text-gray-500">2 - 3 months</td></tr>
-            <tr class="bg-white"><td class="p-4 font-medium">Production SaaS, multi-tenant with API</td><td class="p-4">500,000 - 1,200,000</td><td class="p-4 text-gray-500">4 - 8 months</td></tr>
+            <tr class="bg-white"><td class="p-4 font-medium">Clickable prototype, one core flow</td><td class="p-4 text-gray-600">Number of screens, whether a design exists</td><td class="p-4 text-gray-500">2 to 4 weeks</td></tr>
+            <tr class="bg-gray-50"><td class="p-4 font-medium">MVP with login, billing and one workflow</td><td class="p-4 text-gray-600">Payment methods, user roles, outside integrations</td><td class="p-4 text-gray-500">2 to 3 months</td></tr>
+            <tr class="bg-white"><td class="p-4 font-medium">Production SaaS, multi-tenant with an API</td><td class="p-4 text-gray-600">KYC rules, expected volume, API docs, admin tools</td><td class="p-4 text-gray-500">4 to 8 months</td></tr>
+            <tr class="bg-gray-50"><td class="p-4 font-medium">New features after launch</td><td class="p-4 text-gray-600">How many hours a month you need</td><td class="p-4 text-gray-500">Monthly arrangement</td></tr>
           </tbody>
         </table>
-        <p class="text-xs text-gray-400 mt-2">If your idea is unproven, start with the prototype. Spending 400,000 before a single customer has paid is the most common way SaaS money is wasted.</p>
       </div>
+      <p class="text-gray-600 mb-10">If the idea is unproven, start with the prototype and show it to ten possible customers before paying for anything bigger. Send me the problem, who pays, and the one thing the first version must do, and <a href="/#contact" class="text-primary font-semibold hover:underline">I will send back a quote</a> for that scope.</p>
 
-      <h2 class="text-3xl font-bold mb-8">FAQ</h2>
+      <h2 class="text-3xl font-bold mb-4">After Launch: Getting the First Customers</h2>
+      <p class="text-gray-600 mb-10">Most developers stop at launch. My main work is search and ads, so the same person can plan the pages people will find you through. That means a public site that loads as plain HTML and can be read by Google (see <a href="/services/react-development-nepal.html" class="text-primary font-semibold hover:underline">React and Next.js development</a>), a page for each problem your product solves (<a href="/services/seo-services-nepal.html" class="text-primary font-semibold hover:underline">SEO services</a>), and paid tests to learn which message brings sign-ups (<a href="/services/meta-ads-expert-nepal.html" class="text-primary font-semibold hover:underline">Meta ads</a>).</p>
+
+      <h2 class="text-3xl font-bold mb-8">SaaS Development in Nepal: Questions I Get Asked</h2>
       <div class="space-y-4 mb-12">
-        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">How much does SaaS development cost in Nepal?</summary><div class="px-5 pb-4 text-gray-600">SaaS cost depends heavily on feature scope, third-party integrations, number of user roles, and timeline. Contact with your requirements for a scoped estimate - every project is different.</div></details>
-        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">Can you integrate eSewa or Khalti for a SaaS in Nepal?</summary><div class="px-5 pb-4 text-gray-600">Yes. I've implemented eSewa for Foxnett in production, including the server-to-server verification step. I can integrate eSewa, Khalti, and bank payment gateways.</div></details>
+        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">How much does SaaS development cost in Nepal?</summary><div class="px-5 pb-4 text-gray-600">It depends on the number of user roles, payment methods, outside integrations and whether each customer needs separate data. I quote after reading your scope, so please send the problem you are solving and the one thing the first version must do.</div></details>
+        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">How long does it take to build a SaaS MVP?</summary><div class="px-5 pb-4 text-gray-600">Two to three months is typical for an MVP with login, billing and one workflow. A clickable prototype takes two to four weeks. A production system with tenant isolation, KYC and a public API is closer to four to eight months.</div></details>
+        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">Can you integrate eSewa or Khalti for a SaaS in Nepal?</summary><div class="px-5 pb-4 text-gray-600">Yes. I built the eSewa integration for Foxnett Bulk SMS in production, including the server-to-server check that confirms the money arrived before credits are added. Khalti follows the same pattern: your server looks the payment up before it unlocks anything.</div></details>
+        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">Can a Nepali SaaS charge customers automatically every month?</summary><div class="px-5 pb-4 text-gray-600">Not in the way card subscriptions work abroad. In the standard eSewa and Khalti checkout the customer approves each payment, so most local products use prepaid credits or a renewal reminder with a payment link. I plan the billing around that from the start.</div></details>
+        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">What does multi-tenant mean, and do I need it?</summary><div class="px-5 pb-4 text-gray-600">Multi-tenant means many customers share one system while each sees only their own data. You need it if you are selling the same product to several companies. If you are building an internal tool for one company, you do not, and leaving it out makes the project smaller.</div></details>
+        <details class="border border-gray-200 rounded-xl overflow-hidden"><summary class="px-5 py-4 cursor-pointer font-semibold">Who owns the code and the accounts?</summary><div class="px-5 pb-4 text-gray-600">You do. The code repository, the hosting account, the domain and the payment merchant account should all be in your company's name from the first week, with access given to me.</div></details>
       </div>
     </div>
   </section>
@@ -245,7 +270,7 @@
   <div class="container mx-auto px-4">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       <div><h3 class="text-xl font-bold mb-4">Rahul Ranjan</h3><p class="text-gray-400 mb-4">Independent SEO Expert &amp; Digital Marketing Consultant. Biratnagar, Nepal.</p><a href="https://github.com/rranjanr" target="_blank" rel="me noopener noreferrer" class="text-gray-400 hover:text-white text-sm"><i class="fab fa-github mr-2"></i>github.com/rranjanr</a></div>
-      <div><h3 class="text-xl font-bold mb-4">Services</h3><ul class="space-y-2 text-gray-400"><li><a href="/services/seo-services-nepal.html" class="hover:text-primary transition-colors">SEO Expert Services Nepal</a></li><li><a href="/digital-marketing-nepal.html" class="hover:text-primary transition-colors">Digital Marketing Nepal</a></li><li><a href="/services/web-development-nepal.html" class="hover:text-primary transition-colors">Web Development Nepal</a></li><li><a href="/services/react-development-nepal.html" class="hover:text-primary transition-colors">React Development</a></li><li><a href="/services/saas-development-nepal.html" class="hover:text-primary transition-colors">SaaS Development</a></li>
+      <div><h3 class="text-xl font-bold mb-4">Services</h3><ul class="space-y-2 text-gray-400"><li><a href="/services/seo-services-nepal.html" class="hover:text-primary transition-colors">SEO Expert Services Nepal</a></li><li><a href="/digital-marketing-nepal.html" class="hover:text-primary transition-colors">Digital Marketing Expert Nepal</a></li><li><a href="/services/meta-ads-expert-nepal.html" class="hover:text-primary transition-colors">Meta Ads Expert Nepal</a></li><li><a href="/services/web-development-nepal.html" class="hover:text-primary transition-colors">Web Development Nepal</a></li><li><a href="/services/react-development-nepal.html" class="hover:text-primary transition-colors">React Development</a></li><li><a href="/services/saas-development-nepal.html" class="hover:text-primary transition-colors">SaaS Development</a></li>
           <li><a href="/hire-remote-seo-developer.html" class="hover:text-white transition-colors">Hire Me Remotely (US)</a></li></ul></div>
       <div><h3 class="text-xl font-bold mb-4">Contact</h3><ul class="space-y-2 text-gray-400"><li><i class="fas fa-envelope mr-2"></i><a href="mailto:rahul.ranjan98153@gmail.com" class="hover:text-primary transition-colors">rahul.ranjan98153@gmail.com</a></li><li><i class="fas fa-phone mr-2"></i><a href="tel:+9779805360131" class="hover:text-primary transition-colors">+977 9805360131</a></li><li><i class="fas fa-map-marker-alt mr-2"></i> Biratnagar, Nepal</li></ul></div>
     </div>

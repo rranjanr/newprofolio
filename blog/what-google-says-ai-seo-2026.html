@@ -65,36 +65,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Does llms.txt help SEO?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Not for Google Search. Google's official documentation states that you do not need to create machine readable files, AI text files, markup, or Markdown to appear in Google Search including its generative AI capabilities, because Google Search itself does not use them. Google adds that maintaining an llms.txt file will neither harm nor help visibility or rankings in Google Search, as Google Search ignores them. An llms.txt file may still be read by other systems that choose to support it, but it is not a Google ranking or visibility factor."}
-      },
-      {
-        "@type": "Question",
-        "name": "Is structured data required to appear in AI Overviews?",
-        "acceptedAnswer": {"@type": "Answer", "text": "No. Google states directly that structured data is not required for generative AI search, and warns against overfocusing on structured data. Structured data remains genuinely useful for classic rich results such as FAQ, product, review, and breadcrumb snippets, so it is still worth implementing. It is simply not the mechanism that gets a page into AI Overviews or AI Mode."}
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need to chunk my content for AI search?",
-        "acceptedAnswer": {"@type": "Answer", "text": "No. Google's guidance explicitly says there is no need to break content into tiny pieces for AI to better understand it, and no need to write in a specific way just for generative AI search. Clear headings, well-organised sections, and readable paragraphs are recommended, but that is ordinary good writing rather than a special AI formatting technique."}
-      },
-      {
-        "@type": "Question",
-        "name": "What actually gets a page into Google AI Overviews?",
-        "acceptedAnswer": {"@type": "Answer", "text": "The page must be indexed and eligible for Google Search snippets, and the site must not be opted out of generative AI features in Search Console. Beyond that, Google states there are no additional requirements to appear in AI Overviews or AI Mode and no special optimizations necessary, because generative AI features are rooted in core Search ranking and quality systems. Google says creating content people find unique, compelling, and useful will influence presence in generative AI search more than any other suggestion."}
-      },
-      {
-        "@type": "Question",
-        "name": "What is query fan-out in Google AI Mode?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Query fan-out is the technique where Google issues multiple related searches behind a single user question instead of one search, then assembles the answer from that wider set of results. Google says this produces a wider and more diverse set of helpful links than traditional web search. Practically, it means a page can be cited for a sub-question the user never literally typed, so covering related sub-topics thoroughly matters more than exact-matching one keyword."}
-      },
-      {
-        "@type": "Question",
-        "name": "Can I stop my site appearing in Google AI Overviews?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google announced a Search Console toggle on 3 June 2026 that lets owners decide whether their site appears in and helps ground responses in generative AI Search features. Google states that sites which opt out will not receive traffic or impressions from those generative AI features, and that the control is not used as a ranking signal for search results outside them. The toggle began in the UK and has been rolling out to other countries through 2026. Page-level control is also possible using nosnippet, data-nosnippet, and max-snippet robots meta tags."}
-      }
+      {"@type": "Question", "name": "Does llms.txt help SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Not for Google Search. Google states it does not use these files and that maintaining one will neither harm nor help your visibility or rankings, because Google Search ignores them. Other AI systems may choose to read it, so keeping the file is harmless, but it should never be sold as a Google ranking tactic."}},
+      {"@type": "Question", "name": "Is structured data required to appear in AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google says structured data is not required for generative AI search and warns against overfocusing on it. Schema is still worth implementing for classic rich results such as FAQ, review and breadcrumb snippets, but it is not the mechanism behind AI citations."}},
+      {"@type": "Question", "name": "Do I need to chunk my content for AI search?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google's guidance says there is no need to break content into tiny pieces, and no need to write in a special way for generative AI. Clear headings, sections and readable paragraphs are recommended, but that is ordinary good writing."}},
+      {"@type": "Question", "name": "What actually gets a page into AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "The page must be indexed and snippet-eligible, and the site must not be opted out of generative AI features in Search Console. Beyond that Google says there are no additional requirements and no special optimizations, because AI features run on core Search ranking. Content that is genuinely unique and useful matters more than any technical tweak."}},
+      {"@type": "Question", "name": "What is query fan-out?", "acceptedAnswer": {"@type": "Answer", "text": "Query fan-out is Google issuing multiple related searches behind one user question, then assembling the answer from that wider set. It means your page can be cited for a sub-question the user never literally typed, so covering adjacent sub-topics thoroughly matters more than exact-matching a single keyword."}},
+      {"@type": "Question", "name": "Can I stop my site appearing in AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A Search Console toggle announced on 3 June 2026 controls whether your site appears in generative AI Search features. Opting out removes traffic and impressions from those features, and Google says it is not used as a ranking signal elsewhere. Page-level control is also available through nosnippet, data-nosnippet and max-snippet."}}
     ]
   }
   </script>
@@ -354,7 +330,7 @@
           </div>
         </div>
 
-        <p class="text-gray-700 mb-6 leading-relaxed">For the practical side, including the steps that cost nothing, read the <a href="/blog/seo-geo-aeo-ai-search-2026.html" class="text-primary font-semibold hover:underline">SEO, GEO and AEO guide for 2026</a>.</p>
+        <p class="text-gray-700 mb-6 leading-relaxed">For the practical side, including the steps that cost nothing, read the <a href="/blog/seo-geo-aeo-ai-search-2026.html" class="text-primary font-semibold hover:underline">AI SEO guide for Nepal, with real data</a>.</p>
 
         <h2 class="text-2xl font-bold mt-12 mb-6" style="color:var(--text-1)">Frequently Asked Questions</h2>
         <div class="space-y-4 mb-8">
@@ -446,8 +422,10 @@
       <div>
         <h4 class="font-semibold mb-3">SEO Resources</h4>
         <ul class="space-y-2 text-sm text-gray-400">
-          <li><a href="/services/seo-services-nepal.html" class="hover:text-white transition-colors">SEO Price in Nepal</a></li>
+          <li><a href="/services/seo-services-nepal.html" class="hover:text-white transition-colors">SEO Services Nepal</a></li>
           <li><a href="/blog/seo-expert-nepal.html" class="hover:text-white transition-colors">SEO Expert in Nepal</a></li>
+          <li><a href="/digital-marketing-nepal.html" class="hover:text-white transition-colors">Digital Marketing Expert Nepal</a></li>
+          <li><a href="/services/meta-ads-expert-nepal.html" class="hover:text-white transition-colors">Meta Ads Expert Nepal</a></li>
           <li><a href="/blog/ai-crawler-robots-txt-guide.html" class="hover:text-white transition-colors">AI Crawler Guide</a></li>
           <li><a href="/free-website-audit.html" class="hover:text-white transition-colors">Free Website Audit</a></li>
         </ul>

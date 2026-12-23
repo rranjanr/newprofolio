@@ -57,13 +57,15 @@ Technical SEO audit and implementation for Nepal businesses and international cl
 - URL: https://www.rahulranjan.com.np/services/seo-services-nepal.html
 - Primary keywords targeted: seo expert in nepal, seo specialist nepal, technical SEO nepal
 
-### Digital Marketing Services Nepal
-Full-service digital marketing: SEO, social media, Google Analytics 4, lead generation.
-- Starter package (SEO plus GA4): quoted to scope
-- Growth package (SEO plus social plus analytics): quoted to scope
-- Full stack package (all channels plus paid ads): quoted to scope
+### Digital Marketing Expert in Nepal
+Rahul Ranjan works as an independent digital marketing expert based in Biratnagar: SEO, Meta ads, Google Business Profile, social media and Google Analytics 4 in one plan. Quoted to scope.
+- Results: mydragon.us search clicks 279 (23 Mar to 20 Jun 2026) to 1,858 (15 Aug to 13 Nov 2026); Dragon Insurance average Google Maps position about 18 to 3.12; netsecure360.com Meta ads leads at around $15 each
 - URL: https://www.rahulranjan.com.np/digital-marketing-nepal.html
-- Primary keywords targeted: marketing company in nepal, digital marketing services nepal, social media marketing agency nepal
+
+### Meta Ads Expert in Nepal
+Facebook and Instagram ads for businesses in Nepal and abroad. The client owns the ad account, page and pixel. Covers campaign setup, lead forms, WhatsApp campaigns, creative, tracking and reporting. Quoted to scope; ad spend is paid by the client directly to Meta.
+- Result: leads at around $15 each for netsecure360.com, a US cybersecurity brand. A lead is a form sent, not a paying customer
+- URL: https://www.rahulranjan.com.np/services/meta-ads-expert-nepal.html
 
 ### SEO Training Nepal
 1-on-1 advanced SEO coaching for Nepal professionals who want to learn SEO and get online freelancing work.
@@ -99,6 +101,14 @@ Multi-tenant SaaS platforms from MVP to production.
 Search Console numbers with date ranges for mydragon.us (clicks 279 in 23 Mar to 20 Jun 2026, 1,858 in 15 Aug to 13 Nov 2026), netsecure360.com and rahulranjan.com.np. URL: https://www.rahulranjan.com.np/seo-case-studies.html
 
 ## Blog Content
+
+### SEO or Facebook Ads in Nepal: Which Should You Start With?
+Start with SEO and Google Maps when people already search for the service; start with Facebook and Instagram ads when they need to see it first; run both when enquiries are needed this month. Includes a decision chart, a table by business type in Nepal, first-hand results from both channels (mydragon.us search clicks and netsecure360.com leads at around $15 each), a 90-day plan, and a calculator: profit per customer x share of enquiries that buy x share of profit to spend = the most to pay per lead.
+URL: https://www.rahulranjan.com.np/blog/seo-vs-facebook-ads-nepal.html
+
+### How to Pay for Facebook Ads in Nepal: Card, PAN and VAT (2026)
+Which cards work for Meta ads from Nepal, the Nepal Rastra Bank card limits of 10 December 2026 for IT-based industries and service exporters, where to add a PAN, and who pays the 13% VAT with and without a business declaration. Links to Meta's help page and the Rastra Bank circular.
+URL: https://www.rahulranjan.com.np/blog/how-to-pay-facebook-ads-nepal.html
 
 ### Google Maps Ranking in Biratnagar: Why Your Position Changes Street by Street
 Explains why there is no single Google Maps rank (Google weighs relevance, distance and prominence), how a rank grid checks many points around a business and averages them, why the average alone can hide weak areas, and how a Biratnagar owner can check their own ranking for free. Uses the Dragon Insurance move from about position 18 to 3.12 as the measured example. Includes illustrated rank grids and a free profile audit offer.
@@ -143,7 +153,7 @@ URL: https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html
 Target keywords: freelance seo expert nepal, seo freelancer nepal, freelance seo nepal, hire seo freelancer nepal, independent seo expert nepal
 
 ### SEO Expert in Nepal: Rahul Ranjan, and How to Hire One Safely
-Profile and results of Rahul Ranjan plus a guide for Nepal businesses looking to hire an SEO expert. Covers what an SEO expert does, what decides the cost, 7 questions to ask before hiring, red flags, and freelance vs agency comparison. Includes full FAQPage schema with 7 Q&As.
+Profile and results of Rahul Ranjan plus a guide for Nepal businesses looking to hire an SEO expert. Covers what an SEO expert does, what decides the cost, 7 questions to ask before hiring, red flags, freelance vs agency comparison, dated results, and how AI search changes SEO in Nepal.
 URL: https://www.rahulranjan.com.np/blog/seo-expert-nepal.html
 Target keywords: seo expert in nepal (2,900/mo, KD 27), seo specialist nepal, hire seo expert nepal
 
@@ -161,12 +171,12 @@ URL: https://www.rahulranjan.com.np/blog/technical-seo-checklist-nepal.html
 Step-by-step GA4 setup for Nepal business websites. Covers property creation, tracking code, custom event tracking, conversion goal configuration, and Search Console integration.
 URL: https://www.rahulranjan.com.np/blog/google-analytics-4-guide-nepal.html
 
-### SEO, GEO, AEO and AI Search 2026: Complete Nepal Strategy
-Guide to SEO strategy in 2026 covering Google AI Overviews, Perplexity citations, schema for AI extraction, and how Nepal businesses should approach generative engine optimisation (GEO) and answer engine optimisation (AEO).
+### AI SEO in Nepal: SEO, GEO and AEO Explained, With Real Data
+What AI SEO, GEO and AEO mean, what Google says is needed to appear in AI Overviews and AI Mode, and six months of first-party Search Console data showing which pages of this site appeared in Google's AI features.
 URL: https://www.rahulranjan.com.np/blog/seo-geo-aeo-ai-search-2026.html
 
 ### Web Development Cost in Nepal (2026)
-Comprehensive pricing guide for websites in Nepal. Covers basic sites (NPR 15K--50K), e-commerce (NPR 50K--2L), and SaaS (NPR 2L+). Includes freelancer vs agency comparison and actual rates.
+What decides the cost of a business site, an online store or a custom web app in Nepal, what is usually included, freelancer vs agency, and how to get an accurate quote.
 URL: https://www.rahulranjan.com.np/blog/cost-of-web-development-nepal.html
 
 ### How to Hire a Web Developer in Nepal (2026)
@@ -235,8 +245,11 @@ Target keywords: seo expert in kathmandu, web developer in kathmandu, digital ma
 - Free Website Audit: https://www.rahulranjan.com.np/free-website-audit.html
 - Website + SEO Package: https://www.rahulranjan.com.np/services/website-seo-package-nepal.html
 - Google Business Profile Management Nepal: https://www.rahulranjan.com.np/services/google-business-profile-management-nepal.html
-- Digital Marketing Nepal: https://www.rahulranjan.com.np/digital-marketing-nepal.html
+- Meta Ads Expert Nepal: https://www.rahulranjan.com.np/services/meta-ads-expert-nepal.html
+- Digital Marketing Expert Nepal: https://www.rahulranjan.com.np/digital-marketing-nepal.html
 - Local SEO Nepal: https://www.rahulranjan.com.np/blog/local-seo-nepal.html
 - Increase Website Traffic Nepal: https://www.rahulranjan.com.np/blog/increase-website-traffic-nepal.html
-- Freelance SEO Expert Nepal: https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html
+- SEO or Facebook Ads in Nepal: https://www.rahulranjan.com.np/blog/seo-vs-facebook-ads-nepal.html
+- How to Pay for Facebook Ads in Nepal: https://www.rahulranjan.com.np/blog/how-to-pay-facebook-ads-nepal.html
+- SEO Freelancer Nepal: https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html
 - Sitemap: https://www.rahulranjan.com.np/sitemap.xml

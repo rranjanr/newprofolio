@@ -1316,6 +1316,12 @@ html.dark {
 .prose-article .btn-secondary:hover { text-decoration: none; }
 .prose-article .btn-outline,
 .prose-article .btn-outline:hover { text-decoration: none; }
+/* Links and bold text on coloured panels and buttons keep their own colour */
+.prose-article a.text-white,
+.prose-article a.bg-primary { color: #fff; }
+.prose-article p.text-blue-100 a,
+.prose-article .text-blue-100 strong,
+.prose-article .text-white strong { color: #fff; }
 
 /* ─── Buttons: explicit hover/active colors ─────────────────── */
 .btn-primary:hover { color: #fff; }
@@ -1355,6 +1361,7 @@ a:focus-visible {
 }
 .prose-article thead { background: var(--dark-2); color: #fff; }
 .prose-article thead th {
+    color: #fff;
     padding: 0.85rem 1rem;
     text-align: left;
     font-size: 0.8rem;

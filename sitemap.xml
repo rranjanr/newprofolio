@@ -5,7 +5,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.rahulranjan.com.np/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal.jpg</image:loc>
     </image:image>
@@ -66,7 +66,7 @@
   <!-- SEO case studies -->
   <url>
     <loc>https://www.rahulranjan.com.np/seo-case-studies.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -77,28 +77,33 @@
   <!-- Location page  highest priority new page -->
   <url>
     <loc>https://www.rahulranjan.com.np/web-developer-biratnagar.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <!-- Kathmandu location page -->
   <url>
     <loc>https://www.rahulranjan.com.np/web-developer-seo-kathmandu.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <!-- Digital marketing page -->
   <url>
     <loc>https://www.rahulranjan.com.np/digital-marketing-nepal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <!-- Services hub -->
   <url>
     <loc>https://www.rahulranjan.com.np/services/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <!-- Service pages -->
+  <url>
+    <loc>https://www.rahulranjan.com.np/services/meta-ads-expert-nepal.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+
   <url>
     <loc>https://www.rahulranjan.com.np/services/website-seo-package-nepal.html</loc>
     <lastmod>2026-11-22</lastmod>
@@ -106,12 +111,12 @@
 
   <url>
     <loc>https://www.rahulranjan.com.np/services/google-business-profile-management-nepal.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://www.rahulranjan.com.np/services/web-development-nepal.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -121,18 +126,18 @@
 
   <url>
     <loc>https://www.rahulranjan.com.np/services/react-development-nepal.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://www.rahulranjan.com.np/services/saas-development-nepal.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <!-- Blog hub -->
   <url>
     <loc>https://www.rahulranjan.com.np/blog/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
       <image:image>
       <image:loc>https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal.jpg</image:loc>
     </image:image>
@@ -189,13 +194,23 @@
 
   <url>
     <loc>https://www.rahulranjan.com.np/blog/seo-geo-aeo-ai-search-2026.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
       <image:image>
       <image:loc>https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal.jpg</image:loc>
     </image:image>
   </url>
 
-  <!-- New blog posts (2026-06-28) -->
+  <!-- Blog posts from June 2026 on -->
+  <url>
+    <loc>https://www.rahulranjan.com.np/blog/seo-vs-facebook-ads-nepal.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.rahulranjan.com.np/blog/how-to-pay-facebook-ads-nepal.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+
   <url>
     <loc>https://www.rahulranjan.com.np/blog/google-maps-ranking-biratnagar.html</loc>
     <lastmod>2026-11-22</lastmod>
@@ -213,7 +228,7 @@
 
   <url>
     <loc>https://www.rahulranjan.com.np/blog/seo-expert-nepal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
       <image:image>
       <image:loc>https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal.jpg</image:loc>
     </image:image>
@@ -246,7 +261,7 @@
 
   <url>
     <loc>https://www.rahulranjan.com.np/blog/freelance-seo-expert-nepal.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
       <image:image>
       <image:loc>https://www.rahulranjan.com.np/images/rahul-ranjan-seo-expert-nepal.jpg</image:loc>
     </image:image>
@@ -272,7 +287,7 @@
   <!-- International / US-facing hire page (2026-09-27) -->
   <url>
     <loc>https://www.rahulranjan.com.np/hire-remote-seo-developer.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
 </urlset>
